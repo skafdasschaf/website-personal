@@ -1,4 +1,44 @@
 ---
 title: "Publications"
+filters:
+  - multibib
+citeproc: false
+bibliography:
+  bioinformatics: bioinformatics.bib
+  musicology: musicology.bib
+csl: "apa7-chronological.csl"
+validate-yaml: false
+nocite: "[@*]"
 ---
 
+## Bioinformatics
+
+::: {#refs-bioinformatics}
+:::
+
+## Musicology
+
+::: {#refs-musicology}
+:::
+
+## Theses
+
+::: {.theseslist}
+[Organisation des Austrian Proteomics and Metabolomics Research Symposium 2019](assets/Thesis_uPM_EsserSkalaW.pdf)
+: *Final thesis* (supervisor: Sabine Reithofer-Reinhardt), SMBS, 2019
+
+[Die Lösung des restringierten Steinerbaum-Problems mittels lokaler Suchverfahren](assets/Bachelor_thesis_FUH_SkalaW.pdf)
+: *Bachelor thesis* (supervisor: Friedhelm Kulmann), FernUniversität in Hagen, 2015
+
+[Biochemical and structural characterization of human kallikrein-related peptidase 2 activated by do-it-yourself histidine-tagged bovine enterokinase](https://eplus.uni-salzburg.at/download/pdf/8449347.pdf)
+: *PhD thesis* (supervisors: Hans Brandstetter and Peter Goettig), University of Salzburg, 2014
+
+[Putative macaque and orangutan homologues of tripeptidyl-peptidase II underline the importance of its C-terminal part for enzymatic activity and proper oligomerization](https://eplus.uni-salzburg.at/download/pdf/8434108.pdf)
+: *Master thesis* (supervisor: Hans Brandstetter), University of Salzburg, 2010
+
+Crystallization: From art to science
+: *Bachelor thesis* (supervisor: Hans Brandstetter), University of Salzburg, 2008
+
+Determining the current-voltage characteristic: An electrophysiological study on Aquaporin-6
+: *Bachelor thesis* (supervisor: Peter Pohl), Johannes Kepler University Linz, 2007
+:::

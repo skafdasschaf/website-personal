@@ -1,0 +1,153 @@
+---
+title: Wolfgang Esser-Skala
+about:
+  id: cv
+  template: solana
+  image: images/profile.jpg
+  image-width: 10em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:wolfgang@esser-skala.at
+    - icon: facebook
+      text: Facebook
+      href: https://www.facebook.com/wolfgang.esser.skala
+    - icon: bluesky
+      text: Bluesky
+      href: https://bsky.app/profile/skafdasschaf
+    - icon: twitter
+      text: Twitter
+      href: https://twitter.com/skafdasschaf
+    - icon: mastodon
+      text: Mastodon
+      href: https://fediscience.org/@wesserskala
+    - icon: instagram
+      text: Instagram
+      href: https://www.instagram.com/skafdasschaf
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/wolfgang-esser-skala
+    - text: "{{< ai orcid >}} ORCID"
+      href: https://orcid.org/0000-0002-7350-4045
+    - icon: music-note
+      text: IMSLP
+      href: https://imslp.org/wiki/Category:Skala,_Wolfgang
+    - icon: github
+      text: GitHub
+      href: https://github.com/skafdasschaf
+    - icon: webofscience
+      text: "{{< ai publons >}} Web of Science"
+      href: https://www.webofscience.com/wos/author/rid/L-9370-2017
+    - text: "{{< ai impactstory >}} Impactstory"
+      href: https://profiles.impactstory.org/u/0000-0002-7350-4045
+---
+
+:::{#cv}
+:::
+
+::: {.cvlist}
+# Current positions
+
+University of Salzburg
+: Staff Scientist · *since 2020-11*
+  - member of the [Computational Systems Biology Group](https://www.plus.ac.at/fortelny)
+  - analysis of multi-omics and single cell datasets
+  - research data management
+  - teaching and supervision of internships
+
+Edition Esser-Skala e.U.
+: Founder and owner · *since 2016-01*
+  - musicological research with a focus on 18th-century sacred music
+  - [details](https://edition.esser-skala.at/)
+
+Austrian Red Cross, National Association Upper Austria
+: Volunteer · *since 2003-10*
+  - Emergency medical technician (Rettungssanitäter § 9 SanG)
+  - Ambulance driver (since 2004-02; RS-NFR since 2026-10)
+  - Leadership training level 2 (since 2010-10)
+  - Critical incident stress management peer (2010-06 to 2016-02)
+  - Practical instructor (2005-05 to 2021-10)
+  - Community service (2003-10 to 2004-09)
+
+Cantorey der Kirche der Barmherzigen Brüder Schärding
+: Continuo player · since 2004-03
+  - Expert in realization of figured bass notation according to 18th century practice
+
+
+# Experience
+
+University of Salzburg
+: Postdoc · *2017-06 to 2020-10*
+  - Member of the Christian Doppler Laboratory for Innovative Tools for Biosimilar Characterization
+  - Setup and implementation of algorithms and workflows for biosimilar analysis
+  - High‐throughput data analysis consultation and training for scientists and research assistants
+  - Teaching (big data and research data management, data visualization)
+  - Implementation of IPMA-compliant project management structures to organize scientific conferences, which were applied to organize the Austrian Proteomics and Metabolomics Research Symposium 2019
+  - Webmaster for the pages of, i.a., the CD Lab, the Doctoral College Immunity in Cancer & Allergy, and the Allergy Cancer BioNano Research Centre
+
+Pointner & Rothschädl Ges.m.b.H.
+: Assistant to the CEO · *2014-09 to 2017-05*
+  - Managerial accounting and business reporting
+  - Support and customization of the company’s ERP software
+  - Financial accounting for eleven group companies based in seven European countries
+  - Preparation of separated and consolidated financial statements
+
+University of Salzburg
+: PhD student · *2010-09 to 2014-06*
+  - Member of the [Structural Biology Group](https://www.plus.ac.at/xray)
+  - Biochemical and structural characterization of kallikrein-related peptidase 2
+  - Tutor for laboratory and mathematics courses
+
+
+# Education
+
+SMBS – University of Salzburg Business School<br/>in cooperation with next level consulting
+: Academic Project Manager · *2018-04 to 2019-06*<br/>
+  *passed with distinction*
+
+pma – Projekt Management Austria
+: IPMA Level D Certified Project Management Associate · *2018-07*
+
+FernUniversität in Hagen
+: BSc in business administration and economics · *2011-03 to 2015-02*<br/>
+  *passed with Sehr gut (1,1)*
+
+University of Salzburg
+: PhD in natural sciences · *2010-09 to 2014-09*<br/>
+  *passed [sub auspiciis praesidentis](https://en.wikipedia.org/wiki/Sub_auspiciis_Praesidentis)*
+
+Wifi Salzburg
+: Financial accountant · *2013-09 to 2014-04*<br/>
+  *passed with distinction*
+
+University of Salzburg / University of Linz
+: MSc in molecular biology · *2008-10 to 2010-08*<br/>
+  *passed with distinction*
+
+University of Salzburg / University of Linz
+: BSc in molecular biosciences · *2005-10 to 2008-09*<br/>
+  *passed with distinction*
+
+Austrian Red Cross
+: Emergency medical technician · *2003-10 to 2003-11*<br/>
+  *passed with distinction*
+
+
+
+# Skills
+
+Language
+: - German (native)
+  - English (fluent)
+
+Computer
+: - Expert knowledge of R, Python, LaTeX and LilyPond
+  - Practical knowledge of web development
+  - Sound knowledge of MS Office including VBA programming
+
+Teaching
+: - HSD+ (Course in academic instruction)
+
+Driver’s license
+: - B, C, F
+:::

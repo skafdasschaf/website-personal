@@ -1,0 +1,49 @@
+/*-- scss:defaults --*/
+$primary: #373e48;
+$navbar-hl: white;
+
+
+/*-- scss:rules --*/
+
+// Navbar
+
+.navbar {
+  font-family: 'Cantora One';
+}
+
+.navbar-brand {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-overflow: clip;
+  overflow: visible;
+}
+
+.navbar-brand-container {
+  align-items: center;
+  min-width: 170px;
+}
+
+.navbar-brand-logo {
+  flex-shrink: 0;
+  margin-right: 10px;
+}
+
+.navbar-logo {
+  max-height: 50px;
+  width: auto;
+}
+
+
+// Misc formatting
+
+.imprint dt {
+  font-weight: 400;
+  font-style: italic;
+}
+
+.cvlist dt {
+  font-family: "Cantora One";
+  font-weight: 400;
+  font-size: 1.4rem;
+}

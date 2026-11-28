@@ -47,3 +47,26 @@ $navbar-hl: white;
   font-weight: 400;
   font-size: 1.4rem;
 }
+
+.cvlist dt a {
+  text-decoration: none;
+}
+
+.cvlist dd {
+  margin-bottom: 1.5rem;
+}
+
+.theseslist dt {
+  font-family: "Cantora One";
+  font-weight: 400;
+  font-size: 1.4rem;
+}
+
+.theseslist dd {
+  margin-bottom: 1.5rem;
+  margin-left: 2rem;
+}
+
+.theseslist a {
+  text-decoration: none;
+}

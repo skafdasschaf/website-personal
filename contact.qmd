@@ -2,19 +2,18 @@
 title: "Contact"
 ---
 
-Dr. Wolfgang Esser-Skala<br/>
+Dr. Wolfgang Esser-Skala,<br/>
 BSc uPM B.rer.nat. MA.rer.nat.<br/>
 Wolfgangseestraße 31g<br/>
 5023 Koppl<br/>
 {{< fa envelope >}} [wolfgang@esser-skala.at](mailto:wolfgang@esser-skala.at)<br/>
-{{< fa globe >}} <https://wolfgang.esser-skala.at>
 
 ::: {.imprint}
 Disclosure (§25 Mediengesetz)
 : This website is privately provided and maintained by Wolfgang Esser-Skala, Wolfgangseestraße 31g, 5023 Koppl.
 
 Fonts
-: [EB Garamond](https://fonts.bunny.net/family/eb-garamond) (Text) and [Fredericka the Great](https://fonts.bunny.net/family/fredericka-the-great) (hradings)
+: [EB Garamond](https://fonts.bunny.net/family/eb-garamond) (Text) and [Cantora One](https://fonts.bunny.net/family/cantora-one) (headings)
 
 Image credits
 : all images © Wolfgang Esser-Skala

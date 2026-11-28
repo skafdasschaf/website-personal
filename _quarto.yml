@@ -11,8 +11,6 @@ website:
     left:
     - publications.qmd
     - contact.qmd
-    # background: white
-    # foreground: black
       
 format:
   html:
@@ -25,6 +23,7 @@ format:
         - darkly
         - brand
         - styling.scss
+    respect-user-color-scheme: true
     toc: false
-    # favicon: images/favicon.png
+    favicon: images/logo-small.png
     

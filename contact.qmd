@@ -12,9 +12,6 @@ Wolfgangseestraße 31g<br/>
 Disclosure (§25 Mediengesetz)
 : This website is privately provided and maintained by Wolfgang Esser-Skala, Wolfgangseestraße 31g, 5023 Koppl.
 
-Fonts
-: [EB Garamond](https://fonts.bunny.net/family/eb-garamond) (Text) and [Cantora One](https://fonts.bunny.net/family/cantora-one) (headings)
-
-Image credits
-: all images © Wolfgang Esser-Skala
+Colophon
+: Built with [Quarto](https://quarto.org/). Typeset with [EB Garamond](https://github.com/octaviopardo/EBGaramond12) (Text) and [Ysabeau](https://github.com/CatharsisFonts/Ysabeau/) (headings), all of which are licensed under the [SIL Open Font License 1.1](https://openfontlicense.org/). All images © Wolfgang Esser-Skala.
 :::

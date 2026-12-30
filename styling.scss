@@ -5,10 +5,18 @@ $navbar-hl: white;
 
 /*-- scss:rules --*/
 
+// enable OpenType features
+
+body {
+  font-feature-settings: "liga" 1, "shsw" 1;
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+
+
 // Navbar
 
 .navbar {
-  font-family: 'Cantora One';
+  font-family: $headings-font-family;
 }
 
 .navbar-brand {
@@ -37,19 +45,28 @@ $navbar-hl: white;
 
 // Misc formatting
 
+.about-link-text {
+  font-family: $headings-font-family;
+}
+
 .imprint dt {
   font-weight: 400;
   font-style: italic;
 }
 
+.imprint dd {
+  margin-bottom: 1.5rem;
+}
+
 .cvlist dt {
-  font-family: "Cantora One";
-  font-weight: 400;
+  font-family: $headings-font-family;
+  font-weight: 600;
   font-size: 1.4rem;
 }
 
 .cvlist dt a {
   text-decoration: none;
+  font-weight: 600;
 }
 
 .cvlist dd {
@@ -57,7 +74,7 @@ $navbar-hl: white;
 }
 
 .theseslist dt {
-  font-family: "Cantora One";
+  font-family: $headings-font-family;
   font-weight: 400;
   font-size: 1.4rem;
 }

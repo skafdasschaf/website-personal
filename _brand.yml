@@ -16,17 +16,24 @@ color:
 typography:
   fonts:
     - family: EB Garamond
+      source: file
+      files:
+        - path: fonts/EBGaramond-Regular.ttf
+        - path: fonts/EBGaramond-Italic.ttf
+          style: italic
+        - path: fonts/EBGaramond-Bold.ttf
+          weight: 700
+        - path: fonts/EBGaramond-BoldItalic.ttf
+          weight: 700
+          style: italic
+    - family: Ysabeau
       source: bunny
-      weight: 400
-      style: [normal, italic]
-    - family: Cantora One
-      source: bunny
-      weight: 400
+      weight: [400, 500, 600, 700]
   base:
     family: EB Garamond
-    size: 1.5rem
+    size: 1.4rem
   headings:
-    family: Cantora One
+    family: Ysabeau
   link:
     color: 
       light: "#365993"
